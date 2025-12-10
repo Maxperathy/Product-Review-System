@@ -142,7 +142,7 @@ product-review-system/
 
 ```bash
 # Clone repository
-git clone https://github.com/Maxperathy/Product-Review-System-
+git clone https://github.com/Maxperathy/Product-Review-System
 cd product-review-system
 
 # Install dependencies
